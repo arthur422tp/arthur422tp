@@ -1,9 +1,9 @@
 <h1 align="center">Chia-Heng Yu</h1>
-<p align="center">AI Engineer · Applied Mathematics</p>
+<p align="center">AI Engineer · Mathematics &amp; Chinese Literature</p>
 
 ## About
 
-I'm an AI engineer with a background in applied mathematics. I'm interested in how mathematical ideas can inform the design of AI systems, particularly in information retrieval and LLM agents.
+I'm an AI engineer with an academic background in mathematics and Chinese literature, and a master's degree in applied mathematics from National Chengchi University (NCCU). I'm interested in how mathematical ideas can inform the design of AI systems, particularly in information retrieval and LLM agents.
 
 Most of my personal projects start with a problem I encounter in my own work or studies. I use this space to explore those problems, experiment with possible approaches, and share what I build along the way.
 
